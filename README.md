@@ -16,6 +16,7 @@ A monorepo of MCP (Model Context Protocol) tools, each runnable directly via `uv
 | [mcp-openlibrary](packages/mcp-openlibrary/) | Search books, works, editions, authors, and subjects via the Open Library API |
 | [mcp-steamapi](packages/mcp-steamapi/) | Steam Web API: achievements, library/playtime, profile/social, store metadata |
 | [mcp-backblaze](packages/mcp-backblaze/) | Backblaze B2 Cloud Storage: buckets, file listing, upload/download/delete |
+| [mcp-google-shop](packages/mcp-google-shop/) | Read-only Google Merchant Center and GA4: products, disapprovals, performance, e-commerce reports |
 
 ---
 
